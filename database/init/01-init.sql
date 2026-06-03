@@ -1,0 +1,5 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE catalog_db;
+CREATE DATABASE loan_db;
+CREATE DATABASE notification_db;
+CREATE DATABASE report_db;
